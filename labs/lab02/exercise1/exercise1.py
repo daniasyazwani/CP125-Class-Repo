@@ -3,7 +3,7 @@
 import math
 
 def time_to_minutes(hours,minute):
-    entry_in_minutes = hours * 60 + minute
+    entry_in_minutes = (hours * 60) + minute
     return entry_in_minutes
 
 def calculate_parking_fee(minutes_parked):
