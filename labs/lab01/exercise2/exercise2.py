@@ -2,5 +2,11 @@
 import math 
 def calculate_tent_cost(participants, tent_capacity, tent_price):
     tent = math.ceil(participants / tent_capacity)
-    return 
+    total_cost = tent * tent_price
+    return total_cost
+
+print(calculate_tent_cost(12,4,100))
+print(calculate_tent_cost(13,4,100))
+
+
 
